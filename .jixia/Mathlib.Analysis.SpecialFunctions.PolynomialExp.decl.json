@@ -1,0 +1,1 @@
+[{"value":[658,910],"type":[606,657],"tactics":[[666,910]],"params":[{"type":[596,602],"ref":[592,593],"id":[592,593],"bi":"default"}],"name":"tendsto_div_exp_atTop","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[569,590],"fullname":"Polynomial.tendsto_div_exp_atTop"}]

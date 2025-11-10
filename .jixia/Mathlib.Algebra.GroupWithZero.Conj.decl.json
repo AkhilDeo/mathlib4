@@ -1,0 +1,1 @@
+[{"value":[605,757],"type":[547,604],"tactics":[[613,677],null,[680,695],null,[698,757]],"params":[],"name":"isConj_iff₀","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[{"stx":[519,523],"name":"simp","kind":"global"}]},"kind":"Lean.Parser.Command.theorem","id":[531,544],"fullname":"isConj_iff₀"}]

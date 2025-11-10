@@ -1,0 +1,1 @@
+[{"value":[640,658],"type":[610,639],"tactics":[[648,658]],"params":[],"name":"continuous_eval","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[579,607],"fullname":"MvPolynomial.continuous_eval"}]

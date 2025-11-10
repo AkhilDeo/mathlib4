@@ -1,0 +1,1 @@
+[{"value":[870,1228],"type":[857,869],"tactics":[],"params":[],"name":"reflects_preregular","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[827,854],"fullname":"CategoryTheory.Functor.reflects_preregular"}]

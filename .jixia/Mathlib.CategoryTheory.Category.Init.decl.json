@@ -1,0 +1,1 @@
+[{"value":[442,482],"type":[442,482],"tactics":[],"params":[],"name":"initFn._@._hyg.5","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[{"stx":[442,482],"name":"init","kind":"global"}]},"kind":"Lean.Parser.Command.definition","id":[442,482],"fullname":"initFn._@._hyg.5"}]

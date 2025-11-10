@@ -1,0 +1,1 @@
+[{"value":[536,625],"type":[509,535],"tactics":[],"params":[],"name":"instPreadditiveSingleObj","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[498,625],"fullname":"CategoryTheory.instPreadditiveSingleObj"}]

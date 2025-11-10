@@ -1,0 +1,1 @@
+[{"value":[1517,1525],"type":[1295,1516],"tactics":[],"params":[{"type":[1286,1287],"ref":[1282,1283],"id":[1282,1283],"bi":"default"}],"name":"ι_apply","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[1258,1280],"fullname":"TensorAlgebra.GradedAlgebra.ι_apply"}]

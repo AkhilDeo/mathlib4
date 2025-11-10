@@ -1,0 +1,1 @@
+[{"value":[1216,1347],"type":[1185,1215],"tactics":[[1224,1290],null,[1293,1347]],"params":[],"name":"instAbelian","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":true,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[1174,1347],"fullname":"SheafOfModules.instAbelian"}]

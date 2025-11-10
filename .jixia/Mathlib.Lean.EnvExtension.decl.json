@@ -1,0 +1,1 @@
+[{"value":[366,393],"type":[326,365],"tactics":[],"params":[{"type":[310,322],"ref":null,"id":null,"bi":"instImplicit"}],"name":"instInhabitedState","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[300,393],"fullname":"instInhabitedState"}]

@@ -1,0 +1,1 @@
+[{"value":[602,871],"type":[588,601],"tactics":[],"params":[],"name":"instEncodable","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[577,871],"fullname":"Rat.instEncodable"}]

@@ -1,0 +1,1 @@
+[{"valueReferences":["TypeMax","Eq.refl"],"typeReferences":["TypeMax","Eq"],"type":"TypeMax = Type (max u v)","name":"TypeMax.eq_1","isProp":true},{"valueReferences":[],"typeReferences":[],"type":"Type ((max u v) + 1)","name":"TypeMax","isProp":false}]

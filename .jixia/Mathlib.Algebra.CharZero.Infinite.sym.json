@@ -1,0 +1,1 @@
+[{"valueReferences":["instInfiniteNat","Nat.cast_injective","AddMonoidWithOne.toNatCast","Nat.cast","Infinite.of_injective","Nat"],"typeReferences":["Infinite"],"type":"∀ (M : Type u_1) [inst : AddMonoidWithOne M] [inst : CharZero M], Infinite M","name":"CharZero.infinite","isProp":true}]

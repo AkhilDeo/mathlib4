@@ -1,0 +1,1 @@
+[{"value":[562,616],"type":[551,561],"tactics":[],"params":[],"name":"infinite","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[531,548],"fullname":"CharZero.infinite"}]

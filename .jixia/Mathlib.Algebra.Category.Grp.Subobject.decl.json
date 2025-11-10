@@ -1,0 +1,1 @@
+[{"value":[561,647],"type":[534,560],"tactics":[],"params":[],"name":"wellPowered_addCommGrp","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.instance","id":[509,531],"fullname":"AddCommGrp.wellPowered_addCommGrp"}]

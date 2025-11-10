@@ -1,0 +1,1 @@
+[{"value":[654,688],"type":[626,653],"tactics":[],"params":[],"name":"orientation","modifiers":{"visibility":"protected","recKind":"default","isUnsafe":false,"isNoncomputable":true,"docString":"The standard orientation on `ℂ`. ","attrs":[]},"kind":"Lean.Parser.Command.definition","id":[612,623],"fullname":"Complex.orientation"}]

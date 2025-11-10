@@ -1,0 +1,1 @@
+[{"value":[525,599],"type":[469,524],"tactics":[[533,592],null,[595,599]],"params":[],"name":"tendsto_inverse_atTop_nhds_zero_nat","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[420,462],"fullname":"RCLike.tendsto_inverse_atTop_nhds_zero_nat"}]

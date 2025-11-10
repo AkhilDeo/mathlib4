@@ -1,0 +1,1 @@
+[{"value":[583,644],"type":[558,582],"tactics":[],"params":[],"name":"SemigroupPEmpty","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[{"stx":[518,529],"name":"to_additive","kind":"global"}]},"kind":"Lean.Parser.Command.instance","id":[540,555],"fullname":"SemigroupPEmpty"}]

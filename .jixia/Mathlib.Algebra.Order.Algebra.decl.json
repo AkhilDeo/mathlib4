@@ -1,0 +1,1 @@
+[{"value":[1283,1509],"type":[1257,1282],"tactics":[],"params":[],"name":"algebraMap_monotone","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[1235,1254],"fullname":"algebraMap_monotone"}]

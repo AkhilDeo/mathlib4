@@ -1,0 +1,1 @@
+[{"value":[851,950],"type":[777,850],"tactics":[],"params":[],"name":"mdifferentiable_jacobiTheta","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[747,774],"fullname":"mdifferentiable_jacobiTheta"}]

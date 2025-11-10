@@ -1,0 +1,1 @@
+[{"value":[964,1509],"type":[950,963],"tactics":[],"params":[],"name":"reflects_precoherent","modifiers":{"visibility":"regular","recKind":"default","isUnsafe":false,"isNoncomputable":false,"attrs":[]},"kind":"Lean.Parser.Command.theorem","id":[919,947],"fullname":"CategoryTheory.Functor.reflects_precoherent"}]
